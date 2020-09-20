@@ -1,6 +1,6 @@
 # Markov Inequality Chebechev Inequality and Central Limit Theorem:
 
-## Introductions 
+## Introductions:
 For a random variable following normal distributions. 
 > 68% of points will lie between 1 standard deviation.  
 > 95% of points will lie between 2 standard deviations.  
